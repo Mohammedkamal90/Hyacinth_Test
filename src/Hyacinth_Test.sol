@@ -105,7 +105,7 @@ contract Hyacinth_Test is AccessControl {
      */
     function buy()
         public
-        onlyNotBlacklisted(msg.sender) payable
+        onlyNotBlacklisted(msg.sender)
         returns (uint saleTokenAmount)
     {
         if (!fairLaunchProperties.enabled) revert FairLaunchNotEnabledError();
